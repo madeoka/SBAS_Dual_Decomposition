@@ -76,3 +76,4 @@ The notebook also contains saved cell outputs for review. Running it will create
 ## Acknowledgements
 
 Thanks to the developers and maintainers of the scientific Python libraries and InSAR.dev tools that support this workflow. We also acknowledge the providers of Sentinel-1 access and the CHIRPS and ERA5-Land datasets used in the analysis. Please follow each software and data provider's citation and usage requirements when sharing results.
+This work was supported in part by a grant of access to OpenAI models through the ChatGPT for Academic Researchers program.
